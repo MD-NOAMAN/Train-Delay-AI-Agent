@@ -1,0 +1,16 @@
+@"
+# Secrets & environment
+.env
+.env.*
+
+# Virtual environments & Python cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Windows / editor clutter
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
