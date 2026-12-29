@@ -1,7 +1,7 @@
-@"
-# Secrets & environment
+﻿# Secrets & environment
 .env
 .env.*
+!.env.example
 
 # Virtual environments & Python cache
 venv/
@@ -9,8 +9,24 @@ venv/
 env/
 __pycache__/
 *.py[cod]
+*.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# SQLite journals & local exports
+data/*.db-wal
+data/*.db-shm
+sqlite_sequence.csv
+train_delays.csv
+*.log
+
+# MLflow local runs
+mlruns/
+mlartifacts/
 
 # Windows / editor clutter
 .DS_Store
 Thumbs.db
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+.vscode/
+.idea/

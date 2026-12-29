@@ -1,0 +1,55 @@
+{
+  "17319": {
+    "name": "Hubballi - Hyderabad Express",
+    "corridor": "KLBG-HYB",
+    "stops": ["UBL", "GDG", "BJP", "HG", "GUR", "KLBG", "WADI", "VKB", "LPI", "HYB"],
+    "notes": "Filtered via KLBG -> HYB in ingester.py"
+  },
+  "12701": {
+    "name": "Hussainsagar SF Express",
+    "corridor": "CSMT-KLBG-HYB",
+    "stops": ["CSMT", "DR", "TNA", "KYN", "PUNE", "SUR", "KLBG", "WADI", "VKB", "LPI", "HYB"]
+  },
+  "11019": {
+    "name": "Konark Express",
+    "corridor": "CSMT-KLBG-SC-BBSN",
+    "stops": ["CSMT", "DR", "TNA", "KYN", "PUNE", "SUR", "KLBG", "WADI", "SC", "KZJ", "BZA", "BBSN"]
+  },
+  "18520": {
+    "name": "LTT - Visakhapatnam Express",
+    "corridor": "LTT-KLBG-SC-VSKP",
+    "stops": ["LTT", "TNA", "KYN", "PUNE", "SUR", "KLBG", "WADI", "SC", "KZJ", "BZA", "VSKP"]
+  },
+  "17029": {
+    "name": "Vijayapura - Hyderabad Express",
+    "corridor": "BJP-KLBG-HYB",
+    "stops": ["BJP", "SUR", "KLBG", "WADI", "VKB", "LPI", "HYB"]
+  },
+  "22732": {
+    "name": "Mumbai - Hyderabad SF Express",
+    "corridor": "CSMT-KLBG-HYB",
+    "stops": ["CSMT", "DR", "PUNE", "SUR", "KLBG", "WADI", "VKB", "LPI", "HYB"]
+  },
+  "22231": {
+    "name": "Kalaburagi - SMVT Bengaluru Vande Bharat Express",
+    "corridor": "KLBG-SMVB",
+    "stops": ["KLBG", "YPR", "SMVB"]
+  },
+  "16564": {
+    "name": "Kalaburagi - Bengaluru Express",
+    "corridor": "KLBG-BNC",
+    "stops": ["KLBG", "WADI", "YG", "RC", "MALM", "YPR", "BNC"]
+  },
+  "22155": {
+    "name": "Kalaburagi - Kolhapur SF Express",
+    "corridor": "KLBG-KOP",
+    "stops": ["KLBG", "GUR", "AKOR", "SUR", "KWV", "PVR", "SGLA", "MRJ", "JSP", "HTK", "KOP"]
+  },
+  "57155": {
+    "name": "Kalaburagi - Hyderabad Passenger",
+    "corridor": "KLBG-HYB",
+    "stops": ["KLBG", "WADI", "VKB", "LPI", "HYB"],
+    "requires_from_to": true,
+    "notes": "Skipped by RailCore catalog without explicit from/to params"
+  }
+}

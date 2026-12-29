@@ -1,0 +1,61 @@
+{
+  "model_type": "HistGradientBoostingRegressor",
+  "target": "next_stop_delay_minutes (ETA-assisted provisional)",
+  "feature_columns": [
+    "station_seq",
+    "lag_delay_1",
+    "lag_delay_2",
+    "lag_delay_3",
+    "delta_delay_1",
+    "roll_mean_delay_3",
+    "lag_is_actual_1",
+    "is_actual"
+  ],
+  "train_rows": 13472,
+  "val_rows": 1291,
+  "train_dates": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+  ],
+  "val_dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "metrics": {
+    "persistence_lag1": {
+      "mae": 1.833,
+      "rmse": 4.994
+    },
+    "station_mean": {
+      "mae": 19.088,
+      "rmse": 26.087
+    },
+    "ridge": {
+      "mae": 1.97,
+      "rmse": 4.944
+    },
+    "hgbr": {
+      "mae": 1.699,
+      "rmse": 4.476
+    },
+    "hgbr_val_is_actual_1": {
+      "n": 26,
+      "mae": 4.935,
+      "rmse": 6.348
+    }
+  }
+}
